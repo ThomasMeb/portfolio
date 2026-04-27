@@ -21,6 +21,9 @@ Thumbs.db
 # Streamlit
 .streamlit/secrets.toml
 
+# Local-only generated artifacts (personal QR code, etc.)
+private/
+
 # Environment variables
 .env
 .env.local

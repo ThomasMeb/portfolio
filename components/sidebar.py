@@ -25,7 +25,6 @@ def render_sidebar():
         st.page_link("pages/2_Realisations.py", label="Réalisations", icon="💻")
         st.page_link("pages/3_About.py", label="About", icon="👤")
         st.page_link("pages/4_Contact.py", label="Contact", icon="📧")
-        st.page_link("pages/11_QR_Code.py", label="Mon QR Code", icon="📱")
 
         st.divider()
 
